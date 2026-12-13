@@ -9,6 +9,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .site-nav {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+    .site-nav .nav-links {display:flex;flex-wrap:wrap;justify-content:center;gap:8px clamp(12px,1.25vw,24px)}
+    .site-nav .nav-links a {white-space:nowrap}
+    .site-footer .footer-links {flex-wrap:wrap}
+    @media(max-width:1150px){
+      .site-nav .nav-links {order:3;flex-basis:100%;position:static}
+      .site-nav {height:auto;position:relative;justify-content:center}
+    }
+  </style>
 </head>
 <body>
   <div class="cosmic-bg" aria-hidden="true"></div>
@@ -28,6 +38,8 @@
       <a href="index.html" data-en="Home" data-jp="ホーム">Home</a>
       <a href="digital.html" data-en="Digital Labs" data-jp="デジタルラボ">Digital Labs</a>
       <a href="creative.html" data-en="Creative Works" data-jp="クリエイティブ作品">Creative Works</a>
+      <a href="nebula-of-dreams.html" data-en="Nebula of Dreams" data-jp="夢の星雲">Nebula of Dreams</a>
+      <a href="pipeline.html" data-en="Pipeline" data-jp="制作状況">Pipeline</a>
       <a href="about.html" data-en="About" data-jp="アバウト">About</a>
       <a href="contact.html" data-en="Contact" data-jp="連絡先">Contact</a>
       <a href="store.html" data-en="Store" data-jp="ストア">Store</a>
@@ -189,6 +201,8 @@
     <div class="footer-links">
       <a href="digital.html" data-en="Digital Labs" data-jp="デジタルラボ">Digital Labs</a>
       <a href="creative.html" data-en="Creative Works" data-jp="クリエイティブ作品">Creative Works</a>
+      <a href="nebula-of-dreams.html" data-en="Nebula of Dreams" data-jp="夢の星雲">Nebula of Dreams</a>
+      <a href="pipeline.html" data-en="Pipeline" data-jp="制作状況">Pipeline</a>
       <a href="about.html" data-en="About" data-jp="アバウト">About</a>
       <a href="contact.html" data-en="Contact" data-jp="連絡先">Contact</a>
       <a href="contact.html#developer" data-en="Ask the Developer" data-jp="開発者に連絡">Ask the Developer</a>
