@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Astro Muffin Studios builds practical digital tools and creative worlds for security, safety, dreams, and imagination.">
+  <title>Pipeline | Astro Muffin Studios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .site-nav {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+    .site-nav .nav-links {display:flex;flex-wrap:wrap;justify-content:center;gap:8px clamp(12px,1.25vw,24px)}
+    .site-nav .nav-links a {white-space:nowrap}
+    .site-footer .footer-links {flex-wrap:wrap}
+    @media(max-width:1150px){
+      .site-nav .nav-links {order:3;flex-basis:100%;position:static}
+      .site-nav {height:auto;position:relative;justify-content:center}
+    }
+  </style>
+<style>
+.studio {width:min(92%,980px);margin:clamp(36px,9vw,126px) auto;color:#f4f7ff;font:18px/1.65 system-ui;background:rgba(5,10,27,.91);padding:clamp(20px,5vw,68px);border:1px solid #ffdc863d;border-radius:24px;box-sizing:border-box}
+.studio h1 {font:800 clamp(32px,6vw,78px)/1.1 system-ui;color:#ffdf91;margin:18px 0 28px}
+.studio p {max-width:62ch;margin:12px 0}
+.studio article {border-top:1px solid #ffffff30;padding:25px 0}
+.studio h2 {font:700 clamp(23px,3vw,34px)/1.25 system-ui;margin:8px 0}
+.studio small,.studio a {color:#82e8e1;font-weight:650;letter-spacing:.05em}
+.studio a {display:inline-block;margin-top:26px;text-decoration:underline;text-underline-offset:6px}
+</style></head>
+<body>
+  <div class="cosmic-bg" aria-hidden="true"></div>
+
+  <header class="site-nav">
+    <a class="brand" href="index.html" aria-label="Astro Muffin Studios home">
+      <span class="brand-mark" aria-hidden="true">
+        <span class="brand-muffin"></span>
+      </span>
+      <span class="brand-text">
+        <span>Astro Muffin</span>
+        <small>Studios</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" data-en="Home" data-jp="ホーム">Home</a>
+      <a href="digital.html" data-en="Digital Labs" data-jp="デジタルラボ">Digital Labs</a>
+      <a href="creative.html" data-en="Creative Works" data-jp="クリエイティブ作品">Creative Works</a>
+      <a href="nebula-of-dreams.html" data-en="Nebula of Dreams" data-jp="夢の星雲">Nebula of Dreams</a>
+      <a aria-current="page" href="pipeline.html" data-en="Pipeline" data-jp="制作状況">Pipeline</a>
+      <a href="about.html" data-en="About" data-jp="アバウト">About</a>
+      <a href="contact.html" data-en="Contact" data-jp="連絡先">Contact</a>
+      <a href="store.html" data-en="Store" data-jp="ストア">Store</a>
+    </nav>
+
+    <div class="language-switch" aria-label="Language selector">
+      <button type="button" data-lang="en">EN</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" data-lang="jp">日本語</button>
+    </div>
+  </header>
+
+  <main class="studio"><small>ASTRO MUFFIN STUDIOS</small><h1  data-en="Pipeline" data-jp="制作状況">Pipeline</h1><article><small  data-en="Music review" data-jp="楽曲の見直し">Music review</small><h2>The Wild Hunt</h2><p  data-en="We’re listening through the soundtrack and revisiting tracks that break the mood." data-jp="全編を聴き直し、作品の雰囲気に合わない楽曲を見直しています。">We’re listening through the soundtrack and revisiting tracks that break the mood.</p></article>
+<article><small  data-en="Animation in progress" data-jp="アニメーション制作中">Animation in progress</small><h2>Winter Railway</h2><p  data-en="The forest and valley now loop smoothly. Next we’re sharpening the trees and bringing the treetops back into view." data-jp="森と谷の映像が滑らかにループするようになりました。次は木々を鮮明にし、見切れていた梢まで映るように調整します。">The forest and valley now loop smoothly. Next we’re sharpening the trees and bringing the treetops back into view.</p></article>
+<article><small  data-en="Playable prototype" data-jp="試作版が完成">Playable prototype</small><h2>Great Galactic Slop Burger</h2><p  data-en="Run a food truck in space. Stack burgers and serve alien pilots at the drive-through window." data-jp="宇宙のフードトラックでバーガーを重ね、ドライブスルーにやって来る異星人のパイロットに提供します。">Run a food truck in space. Stack burgers and serve alien pilots at the drive-through window.</p></article>
+<article><small  data-en="Pre-release testing" data-jp="リリース前のテスト">Pre-release testing</small><h2>Deep Scour</h2><p  data-en="A Windows file recovery tool. We’re checking the purchase process before launch." data-jp="Windows向けのファイル復元ツールです。公開に向けて購入手続きを確認しています。">A Windows file recovery tool. We’re checking the purchase process before launch.</p></article>
+</main>
+  <footer class="site-footer" id="contact">
+    <div>
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-muffin"></span>
+        </span>
+        <span class="brand-text">
+          <span>Astro Muffin</span>
+          <small>Studios</small>
+        </span>
+      </a>
+      <p data-en="Practical tools. Creative worlds. A brighter tomorrow." data-jp="実用的なツール。創造的な世界。より明るい明日。">Practical tools. Creative worlds. A brighter tomorrow.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="digital.html" data-en="Digital Labs" data-jp="デジタルラボ">Digital Labs</a>
+      <a href="creative.html" data-en="Creative Works" data-jp="クリエイティブ作品">Creative Works</a>
+      <a href="nebula-of-dreams.html" data-en="Nebula of Dreams" data-jp="夢の星雲">Nebula of Dreams</a>
+      <a href="pipeline.html" data-en="Pipeline" data-jp="制作状況">Pipeline</a>
+      <a href="about.html" data-en="About" data-jp="アバウト">About</a>
+      <a href="contact.html" data-en="Contact" data-jp="連絡先">Contact</a>
+      <a href="contact.html#developer" data-en="Ask the Developer" data-jp="開発者に連絡">Ask the Developer</a>
+      <a href="store.html" data-en="Store" data-jp="ストア">Store</a>
+      <a href="copyright.html" data-en="Copyright" data-jp="著作権">Copyright</a>
+    </div>
+
+    <p class="copyright" data-en="© 2026 Astro Muffin Studios. All rights reserved." data-jp="© 2026 アストロ・マフィン・スタジオ。無断転載を禁じます。">© 2026 Astro Muffin Studios. All rights reserved.</p>
+  </footer>
+
+  <script src="language.js"></script>
+</body>
+</html>
