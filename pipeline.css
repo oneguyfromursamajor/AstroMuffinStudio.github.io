@@ -1,0 +1,36 @@
+.pipe{position:relative;width:min(1100px,92%);margin:5rem auto;color:#f8fbff;line-height:1.6}
+.pipe small{color:#f7c76b;letter-spacing:.14em;font:600 .8rem/2 system-ui;letter-spacing:.13em;text-transform:uppercase}
+.pipe h1,.pipe h2{font-family:Cinzel,Georgia,serif;line-height:1.22;text-wrap:balance;margin:.45em 0}
+.pipe h1{font-size:clamp(2rem,5vw,4.5rem)}
+.pipe h2{font-size:clamp(1.5rem,3vw,2.45rem)}
+.pipe section{margin:3rem 0;padding-top:2rem;border-top:1px solid #ffffff30}
+.pipe .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2rem;margin:1.5rem 0}
+.pipe a{color:#77eee6;text-decoration:none;display:block;position:relative}
+.pipe a:hover{text-decoration:underline}
+.pipe img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#060c18;display:block;border-radius:12px;border:1px solid #ffffff33}
+.pipe b{position:absolute;right:12px;top:12px;background:#031120;color:white;padding:4px 12px;border-radius:20px}
+.pipe h3{margin:1rem 0 .25rem;font-size:1.35rem}
+.pipe p{color:#c7d2e8;margin:0;max-width:65ch;font:1.06rem/1.7 system-ui}
+.pipe aside{background:#101c31;border-left:3px solid #f7c76b;padding:clamp(1rem,4vw,3rem)}
+.pipe aside a{margin-top:1em}
+.pipe .shots a:not(.ready) :is(img,b){display:none}
+.pipe .shots a:not(.ready){pointer-events:none}
+.pipe .shots article{border-top:1px solid #496585;padding:1.2rem 0}
+.pipe .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;padding:0;list-style:none}
+.pipe .tools li{padding:1.25rem;background:#08182dd9;border:1px solid #385036;border-color:#345171;border-radius:12px}
+.pipe .tools span{display:block;color:#c7d2e8;font-size:.98rem}
+.pipe .watch{display:inline-block;color:#041220;background:#f7c76b;padding:.55rem 1.2rem;border-radius:2rem;font-weight:700}
+.pipe aside a{margin-top:1em}
+.pipe a:focus-visible{outline:3px solid gold;outline-offset:4px}
+html[lang=ja] .pipe{line-break:strict;word-break:normal}
+.site-nav .nav-links{flex-wrap:wrap}
+.pipe section{scroll-margin-top:8rem}
+.pipe #studio-updates h2{font:700 1.55rem/1.2 system-ui}
+.pipe .shots article{min-width:0}
+.pipe .shots a:not(.ready){color:#f7c76b}
+.pipe .tools li{overflow-wrap:anywhere}
+.pipe header,.pipe section{background:#050c1dec;border-radius:20px;padding:clamp(18px,4vw,42px)}
+.pipe section{margin:1.5rem 0}
+.pipe header{border:1px solid #f7c76b44}
+.pipe h1{font-size:clamp(2rem,4.6vw,4rem)}
+@media(max-width:620px){.pipe{margin:1.3rem auto}.pipe small{letter-spacing:.07em}}
