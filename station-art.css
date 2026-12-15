@@ -1,0 +1,11 @@
+.station-art{display:grid;grid-template-columns:5fr 8fr;gap:clamp(1rem,3vw,2rem);margin:2rem 0;text-align:left}
+.station-art figure{margin:0;min-width:0}
+.station-art img{display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:12px;border:1px solid #ffffff33}
+.station-art a:hover img,.station-art a:focus-visible img{border-color:#f7c76b}
+.station-art figcaption{font-size:1rem;color:#c7d2e8;line-height:1.55;margin-top:.8rem}
+img.station-crest,.pipe img.station-crest{display:block;width:88px;height:auto;aspect-ratio:auto;border:none;background:none;margin:0 0 1rem}
+@media(max-width:680px){.station-art{grid-template-columns:1fr}}
+.station-credits{display:grid;grid-template-columns:2fr 3fr;gap:1rem;align-items:center;margin:2rem auto;max-width:760px}
+.station-credits img{width:100%;height:auto;border-radius:12px;display:block}
+html:lang(ja) .station-credits .en,html:not(:lang(ja)) .station-credits .jp{display:none}
+@media(max-width:560px){.station-credits{grid-template-columns:1fr}.station-credits img:first-of-type,.station-credits img:nth-of-type(2){max-width:200px;margin:auto}}
