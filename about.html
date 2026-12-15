@@ -9,6 +9,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .developer-art { margin: 1.4rem auto 0; max-width: 36rem; text-align: center }
+    .developer-art img { display: block; width: 100%; height: auto; border-radius: 14px }
+    html:lang(ja) .developer-art .en, html:not(:lang(ja)) .developer-art .jp { display: none }
+    .developer-art figcaption { margin-top: .8rem; color: var(--gold) }
+  </style>
 </head>
 <body>
   <div class="cosmic-bg" aria-hidden="true"></div>
@@ -48,8 +54,12 @@
       <h2 data-en="Independent Studio" data-jp="インディーズスタジオ">Independent Studio</h2>
       <p data-en="Astro Muffin Studios is currently a small independent studio, built by one creator fueled by passion, coffee, and stubborn imagination. Many projects are in development. As the studio grows, the goal is to build a paid creative team, support good people with good work, and bring these worlds to life faster." data-jp="Astro Muffin Studios は現在、情熱とコーヒー、そしてしぶとい想像力で動く一人のクリエイターによる小さなインディーズスタジオです。多くのプロジェクトは開発中です。スタジオが成長したら、有給のクリエイティブチームを作り、良い人たちに良い仕事を届け、これらの世界をもっと早く形にしていくことを目指しています。">Astro Muffin Studios is currently a small independent studio, built by one creator fueled by passion, coffee, and stubborn imagination. Many projects are in development. As the studio grows, the goal is to build a paid creative team, support good people with good work, and bring these worlds to life faster.</p>
 
-      <h2 data-en="Note" data-jp="注記">Note</h2>
-      <p data-en="This page is a clean first pass. The final About and Pipeline copy can be rewritten after the new site structure is locked in." data-jp="このページは最初の整理版です。新しいサイト構造が固まった後で、最終的な About と Pipeline の文章を調整できます。">This page is a clean first pass. The final About and Pipeline copy can be rewritten after the new site structure is locked in.</p>
+      <h2 data-en="Meet the Developer" data-jp="開発者紹介">Meet the Developer</h2>
+      <figure class="developer-art">
+        <img class="en" loading="lazy" width="1536" height="1024" src="assets/pipeline/bss-en-creator.webp" alt="A little green alien in a hoodie gazes up at the Big Dipper.">
+        <img class="jp" loading="lazy" width="1536" height="1024" src="assets/pipeline/bss-jp-creator.webp" alt="パーカーを着た小さな緑色の宇宙人が北斗七星を見上げています。">
+        <figcaption data-en="One Guy From Ursa Major · Creator and developer of Astro Muffin Studios" data-jp="ワン・ガイ・フロム・大熊座｜アストロマフィンスタジオの制作者・開発者">One Guy From Ursa Major · Creator and developer of Astro Muffin Studios</figcaption>
+      </figure>
     </section>
   </main>
 
