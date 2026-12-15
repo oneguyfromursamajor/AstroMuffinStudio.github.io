@@ -1,0 +1,8 @@
+.knight-card,.knight-feature{display:grid;align-items:center;gap:1rem;grid-template-columns:32% 1fr}
+.knight-feature{grid-template-columns:44% 1fr;gap:clamp(1rem,3vw,3rem);margin:2rem 0}
+.knight-feature small{color:#ffda89;letter-spacing:.1em;text-transform:uppercase}
+.knight-feature h2{margin:.6rem 0}
+.knight-feature p,.knight-card p{line-height:1.5}
+.knight-card img,.knight-feature .knight-art img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:radial-gradient(ellipse,#fff4ce,#abd9e7);border-radius:16px;border:0}
+#little-muffins{scroll-margin-top:100px}
+@media(max-width:640px){.knight-feature{grid-template-columns:1fr}.knight-art{max-width:330px;margin:auto}}
