@@ -18,6 +18,14 @@
       .site-nav .nav-links {order:3;flex-basis:100%;position:static}
       .site-nav {height:auto;position:relative;justify-content:center}
     }
+    .nebula-card {
+      --glow: #d3b0ff;
+      border-color: rgba(211,176,255,.58);
+      background:
+        radial-gradient(circle at 76% 26%, rgba(211,176,255,.25), transparent 14rem),
+        radial-gradient(circle at 24% 72%, rgba(151,103,238,.18), transparent 16rem),
+        linear-gradient(145deg, rgba(83,41,128,.32), rgba(6,16,33,.88));
+    }
   </style>
 <link rel="stylesheet" href="knight.css">
 </head>
@@ -97,7 +105,7 @@
           <li data-en="Imagination without limits" data-jp="限界のない想像力">Imagination without limits</li>
         </ul>
       </a>
-          <a class="branch-card branch-link creative-card" id="nebula-of-dreams" href="nebula-of-dreams.html" aria-label="Open Nebula of Dreams" style="grid-column:1 / -1">
+          <a class="branch-card branch-link nebula-card" id="nebula-of-dreams" href="nebula-of-dreams.html" aria-label="Open Nebula of Dreams" style="grid-column:1 / -1">
         <div class="branch-icon" aria-hidden="true">☾</div>
         <h2 data-en="Nebula of Dreams" data-jp="夢の星雲">Nebula of Dreams</h2>
         <p data-en="Escape the noise of everyday life through music, atmospheric worlds, and immersive visual experiences." data-jp="音楽、情緒豊かな世界、没入感のある映像を通じて、日常の喧騒から離れるひとときを。">Escape the noise of everyday life through music, atmospheric worlds, and immersive visual experiences.</p>
@@ -106,7 +114,7 @@
           <li data-en="Relaxation, study, and concentration" data-jp="リラックス、勉強、集中">Relaxation, study, and concentration</li>
           <li data-en="Immersive animated environments" data-jp="没入感のあるアニメーション空間">Immersive animated environments</li>
         </ul>
-        <p style="font-weight:700;color:var(--gold)" data-en="Explore our latest releases" data-jp="最新の公開作品を見る">Explore our latest releases</p>
+        <p style="font-weight:700;color:var(--glow)" data-en="Explore our latest releases" data-jp="最新の公開作品を見る">Explore our latest releases</p>
       </a>
     </section>
 
